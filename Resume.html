@@ -19,6 +19,7 @@
   /* Print Settings to Fix PDF Links (Chrome & Firefox Compatible) */
   @media print {
     @page {
+      size: A4;
       margin: 0.5cm;
     }
     body {
@@ -48,6 +49,14 @@
       width: 66% !important;
       border-radius: 0 !important;
     }
+    /* Print spacing tuned so the resume prints as 5 A4 pages */
+    li { line-height: 1.35 !important; margin-bottom: 5px !important; break-inside: avoid; }
+    li:has(li) { break-inside: auto; }
+    h1 { font-size: 1.45em !important; }
+    .left-col, .right-col { padding: 22px !important; }
+    h2 { margin-top: 20px !important; }
+    h2, h3, .job-title, .company { break-after: avoid; }
+    .footer-block { break-inside: avoid; }
     .resume-wrapper::after {
       display: none;
     }
@@ -304,16 +313,14 @@
       <li>IEEE Transactions on Circuits and Systems for Video Technology.</li>
       <li>IEEE Transactions on Computer-Aided Design of Integrated Circuits & Systems (TCAD)</li>
       <li>IEEE Transactions on Emerging Topics in Computational Intelligence (TETCI)</li>
+      <li>IEEE Transactions on Sustainable Computing (TSUSC)</li>
       <li>ACM Transactions on Embedded Computing Systems.</li>
       <li>The Journal of Supercomputing (Springer Nature).</li>
-      <li>International Journal of Reconfigurable Computing, Wiley.</li>
       <li>Design Automation for Embedded Systems, Discover Internet of Things, (Springer Nature).</li>
       <li>IEEE Access</li>
       <li>CODES+ISSS (Embedded System Week).</li>
       <li>Signal, Image and Video Processing (Springer Nature)</li>
       <li>International Journal of Electronics (Taylor and Francis)</li>
-      <li>SN Computer Science, Scientific Reports (Springer Nature).</li>
-      <li>Defense Science Journal (DRDO, Govt of India)</li>
     </ul>
 
     <h2>External Collaborators</h2>
@@ -397,14 +404,14 @@
           <li style="margin-bottom: 6px;"><em>A method for 360° video stitching using single-shot homography for object detection and real-time tracking.</em><br>
           <strong>Country:</strong> Indian Patent | <strong>Status:</strong> Granted | <strong>Patent No:</strong> 602875 | <strong>App No:</strong> 202541053699 | <strong>Applicant:</strong> IIT Hyderabad</li> 
          
+          <li style="margin-bottom: 6px;"><em>Method and system of selective binarization of deep neural networks.</em><br>
+          <strong>Country:</strong> Indian Patent | <strong>Status:</strong> Granted | <strong>Patent No:</strong> 616274 | <strong>App No:</strong> 202541027676 | <strong>Applicant:</strong> IIT Hyderabad</li>
+
           <li style="margin-bottom: 6px;"><em>Edge Device for Executing a Lightweight Pattern-Aware generative Adversarial Network.</em><br>
           <strong>Country:</strong> US Patent | <strong>Status:</strong> Filed & Published | <strong>App No:</strong> 17/519,589 | <strong>Applicant:</strong> Ceremorphic Technologies Pvt Ltd.</li>
 
           <li style="margin-bottom: 6px;"><em>Computing device.</em><br>
           <strong>Country:</strong> Japanese Patent | <strong>Status:</strong> Filed & Published | <strong>App No:</strong> 2024-139125 | <strong>Applicant:</strong> IIT Hyderabad & Suzuki Motor Corporation</li>
-
-          <li style="margin-bottom: 6px;"><em>Method and system of selective binarization of deep neural networks.</em><br>
-          <strong>Country:</strong> Indian Patent | <strong>Status:</strong> Filed & Published | <strong>App No:</strong> 202541027676 | <strong>Applicant:</strong> IIT Hyderabad</li>
         </ol>
       </li>
       <li><strong>Research Grants:</strong>
